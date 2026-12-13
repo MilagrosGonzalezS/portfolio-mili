@@ -101,7 +101,7 @@ const projects: Project[] = [
   },
   {
     name: "Cande y Diego",
-    url: "https://lagala-candeydiego.com.ar",
+    url: "https://candeydiego.vercel.app",
     category: "weddings",
     thumbnail: "/thumbnails/candiego.png",
   },
