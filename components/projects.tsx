@@ -123,6 +123,12 @@ const projects: Project[] = [
     category: "weddings",
     thumbnail: "/thumbnails/delfiylucho.png",
   },
+  {
+    name: "Lucas y Brigitte",
+    url: "https://lucasybrigitte.ar",
+    category: "weddings",
+    thumbnail: "/thumbnails/lucasybrigitte.png",
+  },
   // Artistic
   {
     name: "Julieta Lopez",
@@ -257,6 +263,7 @@ const priorityNames = [
   "Parkline",
   "Pocho y Mori",
   "Delfi y Lucho",
+  "Lucas y Brigitte",
   "AB Arquitectura",
 ];
 const allProjects = [
