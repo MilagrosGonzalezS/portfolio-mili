@@ -60,6 +60,12 @@ const projects: Project[] = [
     category: "entrepreneur",
     thumbnail: "/thumbnails/ab.png",
   },
+  {
+    name: "Flipa",
+    url: "https://flipa.com.ar",
+    category: "entrepreneur",
+    thumbnail: "/thumbnails/flipa.png",
+  },
   // Sports
   {
     name: "Summa Sports",
@@ -264,6 +270,7 @@ const priorityNames = [
   "Pocho y Mori",
   "Delfi y Lucho",
   "Lucas y Brigitte",
+  "Flipa",
   "AB Arquitectura",
 ];
 const allProjects = [
